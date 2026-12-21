@@ -1,0 +1,4 @@
+*.img
+*.key
+*.log
+.lab-state
